@@ -1,0 +1,25 @@
+img{
+    border-radius: 1000px;
+    border: #001b57 2px solid;
+    height: 15%;
+    width: 15%;
+}
+
+.links {
+    display: flex;
+    flex-direction: column;
+    gap: 2px; 
+    align-items: flex-start; 
+}
+
+.links h3 {
+    margin: 0;
+}
+
+a{
+    text-decoration: none;
+}
+
+ul{         
+    list-style-type: square;
+}
